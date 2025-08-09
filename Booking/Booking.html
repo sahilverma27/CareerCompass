@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Booking</title>
+    <link rel="stylesheet" href="Booking.css">
+</head>
+<body>
+    <h1>Book a Professional</h1>
+    <div class="professional-list">
+        <div class="professional-card">
+            <h2>Dr. John Doe</h2>
+            <p>Degree: PhD in Computer Science</p>
+            <p>Field: Software Engineering, AI</p>
+            <p>Fee: $150</p>
+            <button onclick="redirectToPayment('Dr. John Doe', 150)">Book Now</button>
+        </div>
+
+        <div class="professional-card">
+            <h2>Ms. Jane Smith</h2>
+            <p>Degree: MBA in Business Management</p>
+            <p>Field: Business Strategy, Marketing</p>
+            <p>Fee: $120</p>
+            <button onclick="redirectToPayment('Ms. Jane Smith', 120)">Book Now</button>
+        </div>
+
+        <div class="professional-card">
+            <h2>Mr. Robert Johnson</h2>
+            <p>Degree: Masters in Data Science</p>
+            <p>Field: Data Analytics, Machine Learning</p>
+            <p>Fee: $200</p>
+            <button onclick="redirectToPayment('Mr. Robert Johnson', 200)">Book Now</button>
+        </div>
+    </div>
+
+    <script src="Booking.js"></script>
+</body>
+</html>

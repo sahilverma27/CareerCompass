@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment for Booking</title>
+    <link rel="stylesheet" href="Payment.css">
+</head>
+<body>
+    <h1>Payment for Booking</h1>
+    <div id="payment-details">
+        <h2>Booking Details</h2>
+        <p id="professional-name">Loading...</p>
+        <p id="professional-fee">Loading...</p>
+        <button onclick="proceedToPayment()">Proceed to Payment</button>
+    </div>
+
+    <script>
+        // Get professional name and fee from the URL
+        const urlParams = new URLSearchParams(window.location.search);
+        const professionalName = urlParams.get('professional');
+        const fee = urlParams.get('fee');
+        document.getElementById('professional-name').innerText = 'Professional: ' + professionalName;
+        document.getElementById('professional-fee').innerText = 'Fees: $' + fee;
+
+        function proceedToPayment() {
+            // Add your payment gateway integration here
+            alert('Redirecting to payment gateway for ' + professionalName + ' with fee: $' + fee);
+        }
+    </script>
+</body>
+</html>

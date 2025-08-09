@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Career Quiz</title>
+  <link rel="stylesheet" href="Quiz.css"> 
+</head>
+<body>
+
+  <div class="quiz-container">
+    <h1>Career Quiz</h1>
+
+    <form id="quizForm">
+      <!-- Question 1 -->
+      <div class="question">
+        <h3>1. What subject do you enjoy the most?</h3>
+        <label><input type="radio" name="q1" value="science" required> Science</label><br>
+        <label><input type="radio" name="q1" value="math" required> Math</label><br>
+        <label><input type="radio" name="q1" value="art" required> Art</label><br>
+        <label><input type="radio" name="q1" value="literature" required> Literature</label>
+      </div>
+
+      <!-- Question 2 -->
+      <div class="question">
+        <h3>2. Which of these activities do you prefer?</h3>
+        <label><input type="radio" name="q2" value="problem-solving" required> Problem-Solving</label><br>
+        <label><input type="radio" name="q2" value="creative-writing" required> Creative Writing</label><br>
+        <label><input type="radio" name="q2" value="design" required> Design</label><br>
+        <label><input type="radio" name="q2" value="research" required> Research</label>
+      </div>
+
+      <!-- Question 3 -->
+      <div class="question">
+        <h3>3. What type of environment do you work best in?</h3>
+        <label><input type="radio" name="q3" value="structured" required> Structured, corporate setting</label><br>
+        <label><input type="radio" name="q3" value="creative" required> Creative, flexible environment</label><br>
+        <label><input type="radio" name="q3" value="outdoor" required> Outdoor, fieldwork</label><br>
+        <label><input type="radio" name="q3" value="lab" required> Laboratory or research setting</label>
+      </div>
+
+      <!-- Question 4 -->
+      <div class="question">
+        <h3>4. Which one best describes your personality?</h3>
+        <label><input type="radio" name="q4" value="analytical" required> Analytical and logical</label><br>
+        <label><input type="radio" name="q4" value="artistic" required> Artistic and creative</label><br>
+        <label><input type="radio" name="q4" value="practical" required> Practical and hands-on</label><br>
+        <label><input type="radio" name="q4" value="empathetic" required> Empathetic and caring</label>
+      </div>
+
+      <!-- Question 5 -->
+      <div class="question">
+        <h3>5. How do you like to solve problems?</h3>
+        <label><input type="radio" name="q5" value="logic" required> Using logic and data</label><br>
+        <label><input type="radio" name="q5" value="creativity" required> With creativity and out-of-the-box thinking</label><br>
+        <label><input type="radio" name="q5" value="team" required> Collaborating with others in a team</label><br>
+        <label><input type="radio" name="q5" value="independently" required> Independently, with focus</label>
+      </div>
+
+      <!-- Question 6 -->
+      <div class="question">
+        <h3>6. What kind of tasks do you enjoy?</h3>
+        <label><input type="radio" name="q6" value="physical" required> Physical tasks and hands-on work</label><br>
+        <label><input type="radio" name="q6" value="mental" required> Mental challenges and problem-solving</label><br>
+        <label><input type="radio" name="q6" value="creative" required> Creative tasks and brainstorming</label><br>
+        <label><input type="radio" name="q6" value="organizing" required> Organizing and managing tasks</label>
+      </div>
+
+      <!-- Question 7 -->
+      <div class="question">
+        <h3>7. What kind of job role do you envision for yourself?</h3>
+        <label><input type="radio" name="q7" value="manager" required> Managerial and leadership role</label><br>
+        <label><input type="radio" name="q7" value="technical" required> Technical expert or specialist</label><br>
+        <label><input type="radio" name="q7" value="creative" required> Creative and design-focused</label><br>
+        <label><input type="radio" name="q7" value="support" required> Supporting and helping others</label>
+      </div>
+
+      <!-- Question 8 -->
+      <div class="question">
+        <h3>8. What motivates you the most?</h3>
+        <label><input type="radio" name="q8" value="money" required> Earning a high salary</label><br>
+        <label><input type="radio" name="q8" value="creativity" required> Expressing creativity</label><br>
+        <label><input type="radio" name="q8" value="helping" required> Helping others</label><br>
+        <label><input type="radio" name="q8" value="challenge" required> Solving challenging problems</label>
+      </div>
+
+      <!-- Question 9 -->
+      <div class="question">
+        <h3>9. How do you like to spend your free time?</h3>
+        <label><input type="radio" name="q9" value="reading" required> Reading and researching</label><br>
+        <label><input type="radio" name="q9" value="creating" required> Creating art, music, or writing</label><br>
+        <label><input type="radio" name="q9" value="sports" required> Playing sports or physical activities</label><br>
+        <label><input type="radio" name="q9" value="volunteering" required> Volunteering and helping others</label>
+      </div>
+
+      <!-- Question 10 -->
+      <div class="question">
+        <h3>10. How do you prefer to work?</h3>
+        <label><input type="radio" name="q10" value="independently" required> Independently</label><br>
+        <label><input type="radio" name="q10" value="team" required> In a team</label><br>
+        <label><input type="radio" name="q10" value="combination" required> Combination of both</label><br>
+        <label><input type="radio" name="q10" value="mentoring" required> Mentoring and leading others</label>
+      </div>
+
+    
+      <div class="question">
+        <h3>11. What do you value most in a career?</h3>
+        <label><input type="radio" name="q11" value="stability" required> Job stability</label><br>
+        <label><input type="radio" name="q11" value="creativity" required> Creative freedom</label><br>
+        <label><input type="radio" name="q11" value="leadership" required> Leadership opportunities</label><br>
+        <label><input type="radio" name="q11" value="independence" required> Independence and flexibility</label>
+      </div>
+
+      <div class="question">
+        <h3>12. Which field excites you the most?</h3>
+        <label><input type="radio" name="q12" value="tech" required> Technology</label><br>
+        <label><input type="radio" name="q12" value="art" required> Art and Design</label><br>
+        <label><input type="radio" name="q12" value="medicine" required> Medicine and Healthcare</label><br>
+        <label><input type="radio" name="q12" value="business" required> Business and Finance</label>
+      </div>
+
+      <div class="question">
+        <h3>13. What do you think is your strongest skill?</h3>
+        <label><input type="radio" name="q13" value="communication" required> Communication</label><br>
+        <label><input type="radio" name="q13" value="analytical" required> Analytical thinking</label><br>
+        <label><input type="radio" name="q13" value="creativity" required> Creativity</label><br>
+        <label><input type="radio" name="q13" value="leadership" required> Leadership</label>
+      </div>
+
+      <div class="question">
+        <h3>14. What would you prefer to do in your job?</h3>
+        <label><input type="radio" name="q14" value="research" required> Conduct research</label><br>
+        <label><input type="radio" name="q14" value="design" required> Design and innovate</label><br>
+        <label><input type="radio" name="q14" value="manage" required> Manage and lead teams</label><br>
+        <label><input type="radio" name="q14" value="help" required> Help and support others</label>
+      </div>
+
+      <div class="question">
+        <h3>15. Which kind of work-life balance do you prefer?</h3>
+        <label><input type="radio" name="q15" value="fixed-hours" required> Fixed working hours</label><br>
+        <label><input type="radio" name="q15" value="flexible" required> Flexible working hours</label><br>
+        <label><input type="radio" name="q15" value="remote" required> Remote work</label><br>
+        <label><input type="radio" name="q15" value="travel" required> Travel-based work</label>
+      </div>
+
+      <button type="button" onclick="submitQuiz()">Submit Quiz</button>
+    </form>
+
+    <!-- Display AI-generated career recommendation -->
+    <div id="result" class="result"></div>
+  </div>
+  <script src="submitQuit.js"></script>
+  <script>
+    function submitQuiz() {
+      const answers = {
+        q1: document.querySelector('input[name="q1"]:checked').value,
+        q2: document.querySelector('input[name="q2"]:checked').value,
+        q3: document.querySelector('input[name="q3"]:checked').value,
+        q4: document.querySelector('input[name="q4"]:checked').value,
+        q5: document.querySelector('input[name="q5"]:checked').value,
+        q6: document.querySelector('input[name="q6"]:checked').value,
+        q7: document.querySelector('input[name="q7"]:checked').value,
+        q8: document.querySelector('input[name="q8"]:checked').value,
+        q9: document.querySelector('input[name="q9"]:checked').value,
+        q10: document.querySelector('input[name="q10"]:checked').value,
+        q11: document.querySelector('input[name="q11"]:checked').value,
+        q12: document.querySelector('input[name="q12"]:checked').value,
+        q13: document.querySelector('input[name="q13"]:checked').value,
+        q14: document.querySelector('input[name="q14"]:checked').value,
+        q15: document.querySelector('input[name="q15"]:checked').value
+      };
+
+      const recommendedCareer = generateCareerRecommendation(answers);
+      document.getElementById('result').innerHTML = `<h2>Recommended Career Field: ${recommendedCareer}</h2>`;
+    }
+
+    function generateCareerRecommendation(answers) {
+      // Simple AI-based logic to recommend career based on answers
+      if (answers.q1 === 'science' && answers.q2 === 'problem-solving' && answers.q4 === 'analytical') {
+        return 'Engineer or Data Scientist';
+      } 
+      else if (answers.q1 === 'art' && answers.q2 === 'design' && answers.q4 === 'artistic') {
+        return 'Graphic Designer or Multimedia Artist';
+      } 
+      else if (answers.q1 === 'literature' && answers.q2 === 'creative-writing' && answers.q4 === 'empathetic') {
+        return 'Writer, Journalist, or Copywriter';
+      } 
+      else if (answers.q1 === 'math' && answers.q2 === 'problem-solving' && answers.q4 === 'analytical') {
+        return 'Financial Analyst or Mathematician';
+      } 
+      else if (answers.q1 === 'science' && answers.q2 === 'research' && answers.q4 === 'practical') {
+        return 'Scientist or Researcher';
+      } 
+      else if (answers.q1 === 'business' && answers.q7 === 'manager' && answers.q4 === 'leadership') {
+        return 'Business Manager or Entrepreneur';
+      } 
+      else if (answers.q1 === 'medicine' && answers.q2 === 'helping' && answers.q4 === 'empathetic') {
+        return 'Doctor, Nurse, or Healthcare Professional';
+      } 
+      else if (answers.q1 === 'art' && answers.q2 === 'creative-writing' && answers.q4 === 'artistic') {
+        return 'Screenwriter or Author';
+      } 
+      else if (answers.q1 === 'tech' && answers.q2 === 'problem-solving' && answers.q4 === 'analytical') {
+        return 'Software Developer or IT Specialist';
+      } 
+      else if (answers.q1 === 'outdoor' && answers.q3 === 'outdoor' && answers.q5 === 'physical') {
+        return 'Environmental Scientist or Geologist';
+      } 
+      else if (answers.q1 === 'literature' && answers.q2 === 'research' && answers.q4 === 'empathetic') {
+        return 'Historian or Sociologist';
+      } 
+      else if (answers.q1 === 'science' && answers.q3 === 'lab' && answers.q4 === 'analytical') {
+        return 'Chemist or Biotechnologist';
+      } 
+      else if (answers.q1 === 'art' && answers.q2 === 'creative' && answers.q5 === 'creativity') {
+        return 'Fashion Designer or Interior Designer';
+      } 
+      else if (answers.q1 === 'tech' && answers.q2 === 'problem-solving' && answers.q4 === 'creative') {
+        return 'UX/UI Designer or Web Developer';
+      } 
+      else if (answers.q1 === 'business' && answers.q3 === 'structured' && answers.q4 === 'leadership') {
+        return 'Investment Banker or Corporate Executive';
+      } 
+      else if (answers.q1 === 'science' && answers.q3 === 'lab' && answers.q4 === 'practical') {
+        return 'Lab Technician or Pharmacist';
+      } 
+      else if (answers.q1 === 'sports' && answers.q3 === 'outdoor' && answers.q4 === 'practical') {
+        return 'Athlete or Physical Trainer';
+      } 
+      else if (answers.q1 === 'business' && answers.q7 === 'manager' && answers.q4 === 'practical') {
+        return 'Operations Manager or Project Manager';
+      } 
+      else {
+        return 'Career in Social Work, Education, or Customer Service';
+      }
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+/* General Body Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Profile Details Container */
+#profileDetails {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 400px;
+    text-align: left;
+}
+
+/* Heading */
+#profileDetails h2 {
+    text-align: center;
+}
+
+/* Begin Quiz Button */
+button {
+    padding: 10px 15px;
+    background-color: #0275d8;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 20px;
+    display: block;
+    width: 100%;
+    transition: background-color 0.3s ease;
+}
+
+/* Hover Effect for Begin Quiz Button */
+button:hover {
+    background-color: #025aa5;
+}
+
+    </style>
+</head>
+<body>
+    <!-- Profile Page: Display User's Information -->
+<div id="profileDetails">
+    <h2>User Profile</h2>
+    <p><strong>Name:</strong> John Doe</p> <!-- Replace with actual user data -->
+    <p><strong>Email:</strong> johndoe@example.com</p> <!-- Replace with actual user data -->
+    <p><strong>Gender:</strong> Male</p> <!-- Replace with actual user data -->
+    <p><strong>Current Class:</strong> 12th Grade</p> <!-- Replace with actual user data -->
+    
+    <!-- Begin Quiz Button -->
+    <button onclick="startQuiz()">Begin Quiz</button>
+  </div>
+  
+</body>
+<script>
+    function startQuiz() {
+      // Redirect to the quiz page
+      window.location.href = './Quiz/Quiz.html';
+    }
+  </script>
+</html>
